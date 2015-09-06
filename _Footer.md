@@ -1,1 +1,1 @@
-[[Cafe]]
+[README](https://github.com/rubytaiwan/taipei/blob/master/README.md) | [Wiki Home](https://github.com/rubytaiwan/taipei/wiki) | [[Cafe]]
