@@ -15,9 +15,9 @@
 | Homey's Cafe  | 7 mins   |         | $0        | 3.5 / 5               |      |
 | Xiaomijo Cafe | 10 mins  | 40M/15M | $0        | 4.5 / 5               |      |
 | FabCafe       | 10 mins  | 20M/3M  | $0        | 3.0 / 5               |      |
-| Yaboo         | 10 mins  |         | $0        | * / 5                 | Yes  |
+| Yaboo         | 10 mins  |         | $0        | N/A / 5               | Yes  |
 
-<sub>*location: minutes of travel in nearest MRT</sub>
+<sub>*location: minutes of walking from nearest MRT</sub>
 
 #### Template
 
